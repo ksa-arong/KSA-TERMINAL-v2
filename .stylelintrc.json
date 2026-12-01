@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "no-duplicate-selectors": true,
+    "declaration-block-no-duplicate-properties": true,
+    "declaration-no-important": true,
+    "no-descending-specificity": true
+  }
+}

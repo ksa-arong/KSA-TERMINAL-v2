@@ -1,0 +1,19 @@
+{
+  "name": "ksa-terminal-static",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "lint:css": "node scripts/lint-css.js",
+    "baseline:capture": "node scripts/baseline-workflow.js capture",
+    "baseline:compare": "node scripts/baseline-workflow.js compare",
+    "baseline:update": "node scripts/baseline-workflow.js update",
+    "baseline:verify": "node scripts/baseline-workflow.js verify"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1",
+    "pngjs": "^7.0.0",
+    "postcss": "8.5.33",
+    "stylelint": "^18.0.0"
+  }
+}

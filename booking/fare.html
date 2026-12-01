@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" type="image/png" href="../common/images/logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="운임 정보는 예매처와 이용 선사의 최신 안내를 확인해 주세요.">
+  <title>운임 안내 | 전국 여객선터미널</title>
+  <link rel="stylesheet" href="../common/style.css">
+</head>
+<body class="portal-page portal-subpage">
+  <div id="app"></div>
+  <script src="../common/locales/ko.js"></script>
+  <script src="../common/locales/en.js"></script>
+  <script src="../common/i18n.js"></script>
+  <script src="../common/menu-data.js"></script>
+  <script>
+    window.PORTAL_SUBPAGE_DATA = {
+      menuId: 'booking/fare',
+      rootPrefix: '../',
+      description: { key: 'portalSubpage.description.fare' },
+      // TODO: 실제 항로별 운임 자료 확보 후 확정 콘텐츠로 교체
+      emptyState: {
+        label: { key: 'portalSubpage.preparing' },
+        title: { key: 'portalSubpage.farePending' },
+        href: 'https://island.theksa.co.kr/',
+        external: true,
+        linkLabel: { key: 'portalSubpage.fareAlternative' }
+      }
+    };
+  </script>
+  <script src="../common/dom-utils.js"></script>
+  <script src="../common/path-resolver.js"></script>
+  <script src="../common/layout.js"></script>
+
+</body>
+</html>
